@@ -248,7 +248,8 @@ I aim to build software that is fast, secure, easy to maintain, and genuinely us
 
 </div>
 
-![ContribArt](gitartwork.svg)
+![ContribArt](gitartwork1.svg)
+![ContribArt](gitartwork2.svg)
 
 **Open to meaningful collaborations, innovative projects, and opportunities to build impactful technology.**
 
