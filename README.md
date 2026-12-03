@@ -73,10 +73,10 @@ Node.js · Express.js · REST APIs · JWT Authentication
 ### Databases
 
 <p align="left">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,supabase" alt="Databases: PostgreSQL, Supabase" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb" alt="Databases: PostgreSQL, Supabase, MongoDB" /></a>
 </p>
 
-PostgreSQL · Supabase · SQL
+PostgreSQL · Supabase · MongoDB
 
 ### AI & Machine Learning
 
@@ -193,15 +193,15 @@ A tailoring business website featuring service presentation and an interactive o
 
 <div align="center">
 
-![Adil Hassan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adil-12-Hassan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=CBD5E1)
+![Adil Hassan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adil12hassan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=CBD5E1)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adil-12-Hassan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=CBD5E1)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adil12hassan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=CBD5E1)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Adil-12-Hassan&theme=tokyonight&hide_border=true&background=0B1120&ring=3B82F6&fire=06B6D4&currStreakLabel=8B5CF6)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=adil12hassan&theme=tokyonight&hide_border=true&background=0B1120&ring=3B82F6&fire=06B6D4&currStreakLabel=8B5CF6)
 
 </div>
 
-> These charts are generated live from your GitHub account `Adil-12-Hassan`. No numbers are hard-coded here. The language chart shows repository language distribution - it does not measure programming expertise. If a stats service is temporarily unavailable, GitHub will show a broken image for that card only; the rest of the README is unaffected.
+> These charts are generated live from your GitHub account `adil12hassan`. No numbers are hard-coded here. The language chart shows repository language distribution - it does not measure programming expertise. If a stats service is temporarily unavailable, GitHub will show a broken image for that card only; the rest of the README is unaffected.
 
 ---
 
