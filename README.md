@@ -34,8 +34,8 @@ Learning: Flutter · Machine Learning
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=adil12hassan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=CBD5E1" alt="GitHub Stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adil12hassan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=CBD5E1" alt="Top Languages" />
+<img height="160" src="https://github-stats-extended.vercel.app/api?username=adil12hassan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=CBD5E1" alt="GitHub Stats" />
+<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=adil12hassan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=CBD5E1" alt="Top Languages" />
 
 *Engineering intelligent, secure, and scalable digital solutions.*
 
