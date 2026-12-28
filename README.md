@@ -8,7 +8,7 @@ Building fast, secure, scalable software - web platforms, developer tools, and p
 
 [Portfolio](https://code-with-hassan-phi.vercel.app) ·
 [Velora](https://velorawebsite-tawny.vercel.app) ·
-[LinkedIn](https://www.linkedin.com/in/adil12hassan) ·
+[LinkedIn](https://www.linkedin.com/in/syedadilhassan) ·
 [Email](mailto:syedadilhassan06@gmail.com)
 
 </div>
