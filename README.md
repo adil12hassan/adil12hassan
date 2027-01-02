@@ -19,7 +19,7 @@ IT undergraduate from Pakistan, building solo under **ARQYON Tech**. I care abou
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Velora](https://github.com/adil12hassan/velora-ide) | Desktop IDE with an original studio-canvas design, released for Windows | Rust · React · TypeScript · Tauri |
+| [Velora](https://github.com/syedadilhassan/velora-ide) | Desktop IDE with an original studio-canvas design, released for Windows | Rust · React · TypeScript · Tauri |
 | HireFlow | Professional networking and hiring platform, in development | React · TypeScript · PostgreSQL · Supabase |
 | [CodeWithHassan](https://code-with-hassan-phi.vercel.app) | My portfolio and blog, with reader accounts and an admin CMS | React · Node.js · Express · MongoDB |
 | [ARQYON Tech](https://aryon-website.vercel.app) | Company website for ARQYON Tech products and services | React · Node.js · MongoDB |
@@ -34,8 +34,8 @@ Learning: Flutter · Machine Learning
 
 <div align="center">
 
-<img height="160" src="https://github-stats-extended.vercel.app/api?username=adil12hassan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=CBD5E1" alt="GitHub Stats" />
-<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=adil12hassan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=CBD5E1" alt="Top Languages" />
+<img height="160" src="https://github-stats-extended.vercel.app/api?username=syedadilhassan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=CBD5E1" alt="GitHub Stats" />
+<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=syedadilhassan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=CBD5E1" alt="Top Languages" />
 
 *Engineering intelligent, secure, and scalable digital solutions.*
 
